@@ -74,7 +74,7 @@ BlColorMap >> initializeBrightnessMap [
 
 { #category : #initialization }
 BlColorMap >> initializeCursor [
-
+ 
 	cursor := BlElement new
 		               extent: 20 @ 20;
 		               background: Color red;
