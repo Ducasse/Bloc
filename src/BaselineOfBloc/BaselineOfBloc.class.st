@@ -91,7 +91,7 @@ BaselineOfBloc >> baseline: spec [
 
 			spec
 				package: 'Bloc-Text'
-				with: [ spec requires: #('Bloc') ].
+				with: [ spec requires: #('Bloc' 'Bloc-Text-Rope') ].
 
 			spec
 				package: 'Bloc-Text-Rope'
@@ -137,7 +137,7 @@ BaselineOfBloc >> baseline: spec [
 
 			spec
 				package: 'Bloc-Alexandrie-SVG'
-				with: [ spec requires: #('Bloc' 'Bloc-SVG') ].
+				with: [ spec requires: #('Bloc' 'Bloc-SVG' 'Bloc-Alexandrie') ].
 
 			spec
 				package: 'Bloc-Text-Examples'
@@ -200,7 +200,7 @@ BaselineOfBloc >> baseline: spec [
 					'Bloc-Layout'
 					'Bloc-Text-Elements'
 					'Bloc-Text-Examples'
-					'BlocHost-OSWindow-SDL2') ].
+					'BlocHost-OSWindow-SDL2' 'Bloc-Alexandrie-Exporter') ].
 
 			spec
 				package: 'Bloc-Tests'
@@ -209,7 +209,7 @@ BaselineOfBloc >> baseline: spec [
 					'Bloc-Simulation'
 					'Bloc-Text-Elements'
 					'BlocHost-Morphic'
-					'BlocHost-OSWindow-SDL2') ].
+					'BlocHost-OSWindow-SDL2' 'Bloc-Layout' 'Bloc-Animation') ].
 
 			spec
 				package: 'Bloc-DevTool'
@@ -284,7 +284,7 @@ BaselineOfBloc >> baseline: spec [
 					'Bloc-Tests'
 					'Bloc-Text'
 					'Bloc-Text-Elements'
-					'BlocHost-Morphic') ] ]
+					'BlocHost-Morphic' 'Bloc-SVG') ] ]
 ]
 
 { #category : #'external projects' }
